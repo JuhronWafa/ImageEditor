@@ -1,0 +1,14 @@
+# Image files
+*.png
+*.jpg
+
+# Python Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
